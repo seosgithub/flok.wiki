@@ -3,4 +3,4 @@ The following page lists all the interfaces (Excluding drivers) that are availab
 
 ## Platform information
  * `lsdrivers()` - Returns an array of all the compiled drivers that were in ./app/drivers/$PLATFORM/config.yml
- * `unamep()` - Returns the $PLATFORM name
+ * `uname_p()` - Returns the $PLATFORM name
